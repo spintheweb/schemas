@@ -17,3 +17,7 @@ Specification repository for the **Webbase Ontology Language (WBOL)**, an XML vo
 - Identifiers and routing: prefixed UUID patterns (`[wapc][0-9A-Za-z]+`) and slug format constraints.
 - Referential integrity: XSD `key`/`keyref` constraints for unique UUIDs, `mainpage` references, and visibility role IDs.
 - Content metadata: content kind enumerations, layout sections, localized text (`xml:lang`), and opaque `<metadata>` / `<layout>` containers.
+
+Localized `<text>` entries may omit `xml:lang`; Webspinner interprets them
+using the including webbase's default language. Explicit tags identify the
+language (and optionally region) of the authored value.
