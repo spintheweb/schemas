@@ -15,9 +15,11 @@ validate all WBLL syntax or runtime authorization behavior.
 - Keep runtime semantics and rendering behavior in their owning
   specifications and implementation. Do not encode an unapproved design as
   an XSD constraint.
-- The README documents no repository-specific build or test command. Report
-  the validator used and coordinate downstream validation rather than claiming
-  an undocumented check passed.
+- The README documents no repository-specific build or test command. Validate
+  WBOL XML files with an XSD 1.0 validator (for example,
+  `xmllint --noout --schema wbol.xsd <file.wbol>` or equivalent), report the
+  validator used, and coordinate downstream validation rather than claiming an
+  undocumented check passed.
 
 For cross-repository principles and decision approval, explicitly consult the
 central [AGENTS.md](https://github.com/spintheweb/project/blob/main/AGENTS.md)
